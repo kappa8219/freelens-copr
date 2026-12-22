@@ -4,6 +4,11 @@ This repository repackages the official Freelens RPM for Fedora COPR. It does
 not build Freelens from source. The spec downloads the exact upstream release
 asset and verifies its SHA-256 checksum before extracting its payload.
 
+## Build status
+
+- [FreeLens](https://copr.fedorainfracloud.org/coprs/ok8219/Freelens/builds/)
+- [FreeLens 2](https://copr.fedorainfracloud.org/coprs/ok8219/freelens2/builds/)
+
 ## Update procedure
 
 1. Obtain the current x86_64 RPM's version, download URL, and SHA-256 digest
