@@ -1,5 +1,8 @@
 # Freelens COPR packaging
 
+[![Freelens COPR build status](https://copr.fedorainfracloud.org/coprs/ok8219/Freelens/package/freelens/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/ok8219/Freelens/package/freelens/)
+[![FreeLens 2 COPR build status](https://copr.fedorainfracloud.org/coprs/ok8219/freelens2/package/freelens2/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/ok8219/freelens2/package/freelens2/)
+
 This repository repackages the official Freelens RPM for Fedora COPR. It does
 not build Freelens from source. The spec downloads the exact upstream release
 asset and verifies its SHA-256 checksum before extracting its payload.
